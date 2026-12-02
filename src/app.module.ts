@@ -1,23 +1,21 @@
-import { Module } from '@nestjs/common';
-import { createObserveModule } from '@nestjs/observe';
-import { AppController } from './app.controller.js';
-import { AppService } from './app.service.js';
-import { DishesModule } from './dishes/dishes.module.js';
+import { Module } from "@nestjs/common"
+import { createObserveModule } from "@nestjs/observe"
+import { AppController } from "./app.controller.js"
+import { AppService } from "./app.service.js"
+import { MaterialsModule } from "./materials/materials.module.js"
 
-export const { ObserveModule, ObserveInstrument } = createObserveModule();
+export const { ObserveModule, ObserveInstrument } = createObserveModule()
 
 @Module({
-  imports: [
-    // Distributed tracing, auto-correlated logs, request/job metrics, error
-    // telemetry, alarms, and more — out of the box. Sign up at https://observe.nestjs.com
-    ObserveModule.forRoot({
-      appKey: 'YOUR_APP_KEY',
-      appSecret: 'YOUR_APP_SECRET',
-      serviceId: 'online-store',
-    }),
-    DishesModule,
-  ],
-  controllers: [AppController],
-  providers: [AppService],
+    imports: [
+        ObserveModule.forRoot({
+            appKey: "YOUR_APP_KEY",
+            appSecret: "YOUR_APP_SECRET",
+            serviceId: "construction-materials-store"
+        }),
+        MaterialsModule
+    ],
+    controllers: [AppController],
+    providers: [AppService]
 })
 export class AppModule {}

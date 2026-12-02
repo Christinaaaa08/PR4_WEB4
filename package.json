@@ -1,7 +1,7 @@
 {
-  "name": "online-store",
+  "name": "construction-materials-store",
   "version": "0.0.1",
-  "description": "",
+  "description": "REST API інтернет-магазину будівельних матеріалів на NestJS",
   "author": "",
   "private": true,
   "license": "UNLICENSED",
