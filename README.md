@@ -17,12 +17,9 @@ npm run start:dev
 
 API за замовчуванням: `http://localhost:3000`.
 
-## Скріншоти
-![GET](png/GET.png)
-![POST](png/POST.png)
-![PATCH](png/PATCH.png)
-![DELETE](png/DELETE.png)
-![NOT FOUND](png/NOT_FOUND.png)
+## Скріншоти роботи
+![Запуск і GET](png/run-get.png)
+![CRUD](png/crud.png)
 
 ## Висновок
 API зібрано як набір блоків NestJS: модуль, контролер, сервіс. Запити проходять, відповіді повертаються.
